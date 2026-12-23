@@ -3,7 +3,7 @@
 Application support and QA professional moving into **data engineering**, based in Iași, Romania.
 
 - ~7 years in application support, testing and technical documentation
-- Now building data pipelines with **SQL (PostgreSQL)** and **Python**
+- Now building data pipelines with **SQL (PostgreSQL)** and **Python**, using AI (Claude) as a tutor and code reviewer: I write and test the code myself and can explain every step
 - Languages: Romanian, English, German
 
 ## Projects

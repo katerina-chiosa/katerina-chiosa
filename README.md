@@ -17,4 +17,4 @@ Application support and QA professional moving into **data engineering**, based 
 
 SQL · PostgreSQL · Python · pytest · Git / GitHub · Jira
 
-📫 [LinkedIn](www.linkedin.com/in/katerina-stredie)
+📫 [LinkedIn](https://www.linkedin.com/in/katerina-stredie)

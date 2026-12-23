@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Katerina 👋
 
-<!--
-**katerina-chiosa/katerina-chiosa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Application support and QA professional moving into **data engineering**, based in Iași, Romania.
 
-Here are some ideas to get you started:
+- ~7 years in application support, testing and technical documentation
+- Now building data pipelines with **SQL (PostgreSQL)** and **Python**
+- Languages: Romanian, English, German
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it shows |
+|---|---|
+| [ecommerce-dwh](https://github.com/katerina-chiosa/ecommerce-dwh) | PostgreSQL data warehouse on ~100k real orders: staging → core → star schema, data quality checks, reconciliation, incremental load with upsert |
+| [banking-project](https://github.com/katerina-chiosa/banking-project) | *In progress:* data pipeline for a fictional bank with Python data generation, an exchange-rate API and PostgreSQL layers |
+
+## Tools
+
+SQL · PostgreSQL · Python · pytest · Git / GitHub · Jira
+
+📫 [LinkedIn](www.linkedin.com/in/katerina-stredie)
